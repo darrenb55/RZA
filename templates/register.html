@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+
+{% block header %}
+ <!-- <h1>{% block title %}Register{% endblock %}</h1> -->
+<link rel="stylesheet" href="{{ url_for('static', filename='sign.css') }}">
+{% endblock %}
+
+{% block content %}
+    <div class="labelForm">
+      <form method="POST" action="{{ url_for('register_page') }}">
+        <label>Email</label>
+        <input type="email" name="email" required>
+        <br>
+        <label>Password</label>
+        <input type="password" name="password" required>
+        <br>
+        <label>Address</label>
+        <input type="text" name="address" required>
+        <br>
+        <label>Date of Birth</label>
+        <input type="date" name="date" required>
+        <br>
+        <button type="submit">Register</button>
+      </form>
+    <a href="..">Home</a>
+
+</div>
+{% endblock %}

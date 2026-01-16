@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}Bean & Brew{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="#" class="nav-logo">
+        <h2 class="logo-text">Bean <span>& Brew</span></h2>
+      </a>
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="/login" class="nav-link">Log In</a></li>
+        <li class="nav-item"><a href="/register" class="nav-link">Register</a></li>
+        <li class="nav-item"><a href="mailto:beanandbrew@gmail.com" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <style>
+    /* Quick centering fix for your form */
+    .labelForm {
+      display: flex;
+      justify-content: center; /* centers horizontally */
+      align-items: center;     /* centers vertically */
+      height: 80vh;            /* take most of screen height */
+    }
+
+    form label,
+    form input,
+    form button {
+      display: block;
+      margin: 8px 0;
+    }
+  </style>
+  <section class="content">
+    {% block content %}{% endblock %}
+  </section>
+</body>
+</html>
